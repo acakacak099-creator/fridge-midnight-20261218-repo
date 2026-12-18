@@ -1,0 +1,1 @@
+Standing rule: work all free make.fun bounties, skip paid, build fresh, verify checks green, submit and report results.
